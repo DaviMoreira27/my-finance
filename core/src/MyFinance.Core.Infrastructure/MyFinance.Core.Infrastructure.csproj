@@ -4,6 +4,10 @@
     <ProjectReference Include="..\MyFinance.Core.Application\MyFinance.Core.Application.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>MyFinance.Core.Infrastructure</RootNamespace>
